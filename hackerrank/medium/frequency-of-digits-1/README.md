@@ -25,7 +25,7 @@ Print ten space-separated integers in a single line denoting the frequency of ea
 **Language:** C  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-21T08:56:13.088Z  
+**Submitted:** 2026-12-21T09:25:19.097Z  
 
 ```c
 #include <stdio.h>
