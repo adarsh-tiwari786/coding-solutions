@@ -39,9 +39,9 @@ Output: false
 ## Solution
 
 **Language:** C  
-**Runtime:** 1056 ms (beats 18.90%)  
-**Memory:** 8.2 MB (beats 89.08%)  
-**Submitted:** 2026-12-21T04:57:05.005Z  
+**Runtime:** 1054 ms (beats 20.80%)  
+**Memory:** 8.5 MB (beats 9.24%)  
+**Submitted:** 2026-12-21T05:07:17.220Z  
 
 ```c
 bool checkPerfectNumber(int num) {
