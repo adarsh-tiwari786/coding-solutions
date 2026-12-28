@@ -51,20 +51,20 @@ Output: false
 ## Solution
 
 **Language:** C++  
-**Runtime:** 0 ms  
-**Memory:** 7.8 MB  
-**Submitted:** 2026-12-28T04:57:11.603Z  
+**Runtime:** 1 ms (beats 31.93%)  
+**Memory:** 7.8 MB (beats 37.22%)  
+**Submitted:** 2026-12-28T04:57:17.357Z  
 
 ```cpp
 class Solution {
 public:
     bool isPowerOfTwo(int n) {
         if(n<=0){
-
-       
+            return false;
+        }
         while(n%2!=1){
             n=n/2;
-        } }
+        }
         return n==1;
     }
 };
