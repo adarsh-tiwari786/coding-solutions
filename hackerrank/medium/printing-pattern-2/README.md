@@ -29,7 +29,7 @@ $1 \le n \le 1000$
 **Language:** C  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-21T09:34:06.534Z  
+**Submitted:** 2026-12-28T08:18:51.302Z  
 
 ```c
 #include <stdio.h>
