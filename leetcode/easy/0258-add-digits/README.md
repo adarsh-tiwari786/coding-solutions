@@ -43,23 +43,15 @@ Output: 0
 ## Solution
 
 **Language:** C++  
-**Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 8.6 MB (beats 32.47%)  
-**Submitted:** 2026-12-28T04:24:48.938Z  
+**Runtime:** 1 ms (beats 32.18%)  
+**Memory:** 8.7 MB (beats 32.47%)  
+**Submitted:** 2026-12-28T04:29:46.983Z  
 
 ```cpp
 class Solution {
 public:
     int addDigits(int num) {
-            while(num>=10){
-                int sum=0;
-                while(num!=0){
-                    sum=sum+num%10;
-                    num=num/10;
-                }
-                num=sum;
-            }
-            return num;
+            return 1+(num-1)%9;
     }
     
 };
